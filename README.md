@@ -1,1 +1,0 @@
-# Naqash-Azeem-Khan
